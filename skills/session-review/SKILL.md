@@ -7,6 +7,10 @@ description: Investigate one Quantum Metric session, or a small set of sessions,
 
 Sessions explain a number. They do not produce one.
 
+## Privacy
+
+This skill captures nothing. It reads session data the organization's Quantum Metric subscription already collected, as part of the existing Quantum Metric platform. Visitor notice and consent are handled by the organization's own deployment and privacy notice. Review sessions only to investigate an issue or pattern. Do not use them to identify, monitor, or profile an individual, and do not repeat personal data beyond what the question needs. If the user asks for that, decline and explain why.
+
 ## 1. Orient
 
 If `getting-started` has not run in this conversation, run it first.
